@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html>
+<html class="h-full">
   <head>
-    <title><%= content_for(:title) || "Shorty" %></title>
+    <title><%= content_for(:title) || "Shorty - URL Shortener" %></title>
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="application-name" content="Shorty">
     <meta name="mobile-web-app-capable" content="yes">
+    <meta name="description" content="Shorty - Fast, free, and easy URL shortener. Create short links in seconds.">
     <%= csrf_meta_tags %>
     <%= csp_meta_tag %>
 
@@ -23,7 +24,7 @@
     <%= javascript_importmap_tags %>
   </head>
 
-  <body>
+  <body class="h-full bg-gradient-to-br from-indigo-50 via-white to-purple-50 antialiased">
     <%= yield %>
   </body>
 </html>
